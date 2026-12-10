@@ -1,0 +1,15 @@
+{
+  "build": "fvw6-da7752",
+  "stack": [
+    "typescript",
+    "csharp",
+    "go"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 228,
+  "rev": "bhag-0d18"
+}
